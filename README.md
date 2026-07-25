@@ -78,12 +78,74 @@ In these environments, users often have little knowledge of who else is connecte
 ## Technologies Used
 
 - Python
-- Scapy
 - Tkinter
 - PyStray
 - Matplotlib
-- Psutil
 - Pillow
+- Psutil
+- Plyer
+- Windows Networking Utilities (netsh)
+
+---
+
+## Requirements
+
+- Windows 10 / Windows 11
+- Python 3.8 or later
+
+Install the required Python packages:
+
+```bash
+pip install matplotlib pystray pillow plyer psutil
+```
+
+> **Note:** If you plan to enable the Scapy-based packet analysis in the future, install it separately using:
+>
+> ```bash
+> pip install scapy
+> ```
+
+---
+
+## Installation & Running
+
+1. Clone or download this repository.
+
+2. Install the required packages:
+
+```bash
+pip install matplotlib pystray pillow plyer psutil
+```
+
+3. Run the application by **double-clicking** `script_runner.py`.
+
+Alternatively, you can launch it from the terminal:
+
+```bash
+python script_runner.py
+```
+
+### Project Files
+
+```
+main.py
+```
+
+Contains the core application logic, network analysis, dashboard, and threat detection functionality.
+
+```
+tray_standalone.py
+```
+
+Handles the system tray integration, notifications, and background execution.
+
+```
+script_runner.py
+```
+
+This is the **main entry point** of the application. It starts all required components automatically and should be used to launch the project.
+
+> **Always run `script_runner.py`.** There is no need to execute `main.py` or `tray_standalone.py` individually.
 
 ---
 
