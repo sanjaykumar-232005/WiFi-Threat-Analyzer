@@ -116,6 +116,7 @@ pip install matplotlib pystray pillow plyer psutil
 ```bash
 pip install matplotlib pystray pillow plyer psutil
 ```
+> **Important:** Keep `main.py`, `script_runner.py`, `tray_standalone.py`, and `wifi.ico` in the **same folder**. The application depends on these files being together to run correctly.
 
 3. Run the application by **double-clicking** `script_runner.py`.
 
